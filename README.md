@@ -54,6 +54,7 @@ This separation is intentional for five architectural reasons:
 | `sw.js` | Offline Service Worker (`trasu-x-offline-v4.1`) |
 | `assets/` | Compiled Vite CSS and JS bundles (`index-BZ971p8R.css`, `index-D0xr-jUX.js`, `index-C-TTwu14.js`) |
 | `favicon.svg`, `icons.svg`, `vite.svg` | Vector icons and application favicons |
+| `LICENSE` | MIT License (100% open source) |
 | `TrasureX.apk`, `TrasureX-v5.apk` | Latest Android APK build (5,601,209 bytes) |
 | `TrasureX-v4.apk` | Android APK v4 build (5,597,383 bytes) |
 | `app-debug.apk` | Debug APK build (5,601,500 bytes) |
@@ -83,4 +84,4 @@ This separation is intentional for five architectural reasons:
 
 ## Open Source
 
-TRASURE X (`trasure-x-app`) is **100% open source** and built with zero telemetry by [pheonix14](https://github.com/pheonix14).
+TRASURE X (`trasure-x-app`) is **100% open source** under the [MIT License](./LICENSE) and built with zero telemetry by [pheonix14](https://github.com/pheonix14).
